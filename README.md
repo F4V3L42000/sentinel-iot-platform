@@ -1,5 +1,7 @@
 # Sentinel IoT Platform
 
+> **Technical portfolio:** [Eduardo Mendes — engineering, automation & IT support](portfolio/README.md) · [Data center engineering skills](portfolio/data-center-readiness.md)
+
 Personal IoT and cybersecurity project using ESP32, embedded systems and secure device communication.
 
 ## Overview
