@@ -12,6 +12,13 @@ Amazon operations associate with hands-on experience in process automation, IT s
 - [Data center engineering skills and development](data-center-readiness.md)
 - [Sentinel embedded systems](../README.md)
 
+## Engineering development and evidence
+
+- [Engineering journal (2025–2026)](engineering-journal.md)
+- [Technical competency matrix](skills-matrix.md)
+- [Infrastructure monitoring lab — proposed](data-center-lab/README.md)
+- [Project evidence gallery](evidence/README.md)
+
 ## Technical skills
 JavaScript, HTML, CSS, browser userscripts, Excel queries and data transformation, ESP32, Arduino IDE, GPIO, Wi-Fi, PC assembly, Windows configuration, technical documentation and hardware troubleshooting.
 
